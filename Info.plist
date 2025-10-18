@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key>
+    <string>MyBrowser</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.example.mybrowser</string>
+    <key>CFBundleExecutable</key>
+    <string>MyBrowser</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleVersion</key>
+    <string>1.0</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0</string>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>en</string>
+    <key>LSRequiresIPhoneOS</key>
+    <true/>
+    <!-- Do not use a storyboard. We'll create our window manually in AppDelegate. -->
+    <key>UIMainStoryboardFile</key>
+    <string></string>
+    <key>UILaunchStoryboardName</key>
+    <string></string>
+
+    <!-- Enable file sharing and document opening.  This makes the app's Documents
+         directory visible in the Files app and allows editing in place. -->
+    <key>UIFileSharingEnabled</key>
+    <true/>
+    <key>LSSupportsOpeningDocumentsInPlace</key>
+    <true/>
+
+    <!-- Allow arbitrary web traffic.  Because this is a personal project and
+         will not be distributed on the App Store, we can disable App
+         Transport Security.  If you wish to restrict network access, adjust
+         these values. -->
+    <key>NSAppTransportSecurity</key>
+    <dict>
+        <key>NSAllowsArbitraryLoads</key>
+        <true/>
+    </dict>
+</dict>
+</plist>

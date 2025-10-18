@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!--
+      Unsandboxed entitlement.  When installed on a jailbroken device,
+      this removes the application sandbox, allowing full filesystem
+      access.  This entitlement will cause rejection on non‑jailbroken
+      devices and is only provided for educational purposes.
+    -->
+    <key>com.apple.private.security.no-sandbox</key>
+    <true/>
+    <!-- Keep container access: we do not specify no-container so the app
+         still maintains a Documents directory, which is useful for
+         file sharing. -->
+</dict>
+</plist>
